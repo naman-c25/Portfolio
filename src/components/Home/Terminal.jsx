@@ -49,8 +49,8 @@ function Terminal() {
       "DevOps:       Docker · Kubernetes · CI/CD · Git · GitHub",
     ],
     experience: () => [
-      "Mar 2026–Aug 2026  Sirhaana              Technical Intern — RBAC, Redis prompt caching, self-healing deploys",
-      "Jan 2026–Mar 2026  The Spiritual Company Full Stack Dev Intern — CI/CD, Redis caching, AI chat assistant",
+      "Mar 2026–Aug 2026  Sirhaana              Technical Intern — PBAC system, TypeORM/MySQL, Docker/CI",
+      "Jan 2026–Mar 2026  The Spiritual Company Full Stack Dev Intern — MongoDB, Redis caching",
     ],
     contact: () => [
       "Email: namanchaudhary2510@gmail.com",
