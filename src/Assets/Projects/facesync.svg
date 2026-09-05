@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#160e22"/>
+      <stop offset="1" stop-color="#241436"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f472b6" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#f472b6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="700" cy="60" r="180" fill="#f472b6" opacity="0.07"/>
+  <circle cx="80" cy="420" r="140" fill="#f472b6" opacity="0.05"/>
+
+  <text x="56" y="86" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#f3ecfa">FaceSync</text>
+  <rect x="56" y="100" width="120" height="4" rx="2" fill="url(#glow)"/>
+  <rect x="56" y="100" width="46" height="4" rx="2" fill="#f472b6"/>
+
+  <rect x="40" y="126" width="720" height="216" rx="12" fill="#120a1c" stroke="#f472b6" stroke-opacity="0.35"/>
+  <rect x="40" y="126" width="720" height="34" rx="12" fill="#1a1226"/>
+  <rect x="40" y="148" width="720" height="12" fill="#1a1226"/>
+  <circle cx="64" cy="143" r="6" fill="#ff5f57"/>
+  <circle cx="84" cy="143" r="6" fill="#febc2e"/>
+  <circle cx="104" cy="143" r="6" fill="#28c840"/>
+
+  <text x="76" y="184" font-family="Consolas, Menlo, monospace" font-size="15" fill="#f3ecfa"><tspan fill="#f472b6" font-weight="700">$</tspan> python app.py --port 8001</text>
+  <text x="76" y="212" font-family="Consolas, Menlo, monospace" font-size="15" fill="#b39ddb">[ml] SCRFD + ArcFace + MediaPipe + MiniFASNet on ONNX Runtime</text>
+  <text x="76" y="242" font-family="Consolas, Menlo, monospace" font-size="15" fill="#b39ddb">[1:N] best 0.87, margin 0.19 vs runner-up &#8594; MATCH</text>
+  <text x="76" y="272" font-family="Consolas, Menlo, monospace" font-size="15" fill="#b39ddb">[liveness] passive check passed, anti-spoof 0.94</text>
+  <text x="76" y="302" font-family="Consolas, Menlo, monospace" font-size="15" fill="#f472b6">&#10003; AES-256-GCM template &#183; scrypt PIN verified</text>
+
+  <rect x="56" y="368" rx="12" width="60" height="26" fill="none" stroke="#f472b6" stroke-opacity="0.55"/>
+  <text x="86" y="386" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#e4d8f0">React</text>
+  <rect x="128" y="368" rx="12" width="80" height="26" fill="none" stroke="#f472b6" stroke-opacity="0.55"/>
+  <text x="168" y="386" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#e4d8f0">Express</text>
+  <rect x="220" y="368" rx="12" width="84" height="26" fill="none" stroke="#f472b6" stroke-opacity="0.55"/>
+  <text x="262" y="386" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#e4d8f0">FastAPI</text>
+  <rect x="316" y="368" rx="12" width="112" height="26" fill="none" stroke="#f472b6" stroke-opacity="0.55"/>
+  <text x="372" y="386" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#e4d8f0">ONNX Runtime</text>
+  <rect x="440" y="368" rx="12" width="96" height="26" fill="none" stroke="#f472b6" stroke-opacity="0.55"/>
+  <text x="488" y="386" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#e4d8f0">MongoDB</text>
+</svg>

@@ -4,26 +4,24 @@ import ProjectCard from "./ProjectCards";
 import GithubStats from "./GithubStats";
 import Particle from "../Particle";
 import Reveal from "../Reveal";
-import naulej from "../../Assets/Projects/naulej.svg";
-import financeAdvisor from "../../Assets/Projects/finance-advisor.svg";
-import flashdb from "../../Assets/Projects/flashdb.svg";
+import facesync from "../../Assets/Projects/facesync.svg";
 import meethub from "../../Assets/Projects/meethub.svg";
 import venturestay from "../../Assets/Projects/venturestay.svg";
 import careersphere from "../../Assets/Projects/careersphere.svg";
 
 const projects = [
   {
-    imgPath: naulej,
-    title: "Naulej",
-    tagline: "Student career development platform with AI-powered resume scoring.",
+    imgPath: facesync,
+    title: "FaceSync",
+    tagline: "Face-recognition payment terminal with 1:N identification and anti-spoofing.",
     points: [
-      "Shipped a MERN job platform with separate student and recruiter roles across 22 REST endpoints, deployed on AWS EC2.",
-      "Scored resumes against job descriptions using GPT-4o-mini — the PDF is parsed once at upload and cached, so each check costs one API call and returns a match score, keyword coverage, missing skills, and suggested fixes.",
-      "Kept resumes off the app server by streaming uploads to S3 and serving them back through presigned URLs that expire in minutes; Razorpay payments unlock premium only after the HMAC signature verifies server-side.",
+      "Built a face-recognition payment terminal with React, Express, and FastAPI doing 1:N identification, refusing near-ties rather than charging the wrong person.",
+      "Wired four pretrained models (SCRFD, ArcFace, MediaPipe, MiniFASNet) onto one shared ONNX Runtime for detection, liveness, and anti-spoofing — blocking 4/4 photo and screen attacks on a labelled benchmark.",
+      "Encrypted face templates with AES-256-GCM and hashed PINs with scrypt and a server-side pepper, so a stolen database yields neither; 385 tests across Python and Node.",
     ],
-    tech: ["React", "Node.js", "MongoDB", "AWS EC2", "AWS S3", "Razorpay"],
-    ghLink: "https://github.com/naman-c25/Naulej",
-    demoLink: "https://naulej.com/",
+    tech: ["React", "Express", "FastAPI", "ONNX Runtime", "MongoDB"],
+    ghLink: "https://github.com/naman-c25/FaceSync",
+    demoLink: "https://facesync-production.up.railway.app/",
   },
   {
     imgPath: careersphere,
@@ -50,34 +48,6 @@ const projects = [
     tech: ["React", "WebRTC", "Socket.io", "MongoDB"],
     ghLink: "https://github.com/naman-c25/MeetHub",
     demoLink: "https://meet-hub-2jcd.vercel.app/",
-  },
-  {
-    imgPath: financeAdvisor,
-    title: "Finance Advisor & Expense Tracker",
-    tagline:
-      "AI-powered personal finance PWA with real-time sync and multi-currency support.",
-    points: [
-      "Crafted a React 19/TypeScript personal finance PWA with Firebase Realtime Database, using event-driven listeners to synchronize transactions, goals, and financial analytics in real time.",
-      "Devised a resilient Gemini-based financial advisor with a 4-endpoint fallback chain spanning API versions and models, automatically failing over when upstream endpoints return errors.",
-      "Enforced UID-scoped Firebase security rules with Google OAuth/email authentication, shipped as an installable PWA with service-worker caching and multi-currency support.",
-    ],
-    tech: ["React 19", "TypeScript", "Firebase", "Gemini AI", "PWA"],
-    ghLink: "https://github.com/naman-c25/Finance-Advisor-and-Expense-Tracker",
-    demoLink: "https://fadext.netlify.app/",
-  },
-  {
-    imgPath: flashdb,
-    title: "FlashDB",
-    tagline: "A Redis-compatible in-memory data store built from scratch in Java.",
-    points: [
-      "Built a Redis-compatible in-memory data store from scratch in Java with zero runtime dependencies, implementing the real RESP2 wire protocol so redis-cli and Jedis connect unmodified.",
-      "Implemented all 5 core Redis data types with TTL-based lazy/active expiry, maxmemory eviction (LRU/random/volatile-TTL), pub/sub with per-connection outbound queues, and MULTI/EXEC transactions with WATCH-based optimistic locking.",
-      "Added RDB snapshotting and AOF persistence with crash recovery, validated through 200 tests — including concurrent-write races and real Docker SIGKILL restarts proving zero data loss.",
-    ],
-    tech: ["Java", "RESP2", "Docker", "Virtual Threads"],
-    ghLink: "https://github.com/naman-c25/FlashDB",
-    demoLink:
-      "https://raw.githubusercontent.com/naman-c25/FlashDB/main/docs/demo-main.gif",
   },
   {
     imgPath: venturestay,

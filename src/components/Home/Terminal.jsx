@@ -46,7 +46,7 @@ function Terminal() {
       "Frontend:     React.js · Next.js · Redux Toolkit · Tailwind CSS · Bootstrap",
       "Backend:      Node.js · Express.js · REST APIs · WebSockets · Socket.io · Redis",
       "Database:     MySQL · MongoDB · PostgreSQL",
-      "DevOps:       Docker · Kubernetes · CI/CD · AWS (EC2, S3) · Git",
+      "DevOps:       Docker · Kubernetes · CI/CD · Git · GitHub",
     ],
     experience: () => [
       "Mar 2026–Aug 2026  Sirhaana              Technical Intern — RBAC, Redis prompt caching, self-healing deploys",

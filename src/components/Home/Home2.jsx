@@ -43,7 +43,7 @@ function Home2() {
               <br />
               I've shipped role-based access systems, payment integrations, and
               containerized services with{" "}
-              <b className="purple">Docker, Kubernetes, and AWS</b>.
+              <b className="purple">Docker, Kubernetes, and CI/CD pipelines</b>.
               <br />
               <br />
               A peak LeetCode contest rating of 1510, 2★ on CodeChef, and 400+
