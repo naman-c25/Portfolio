@@ -4,12 +4,26 @@ import ProjectCard from "./ProjectCards";
 import GithubStats from "./GithubStats";
 import Particle from "../Particle";
 import Reveal from "../Reveal";
+import maritimeguard from "../../Assets/Projects/maritimeguard.svg";
 import facesync from "../../Assets/Projects/facesync.svg";
 import meethub from "../../Assets/Projects/meethub.svg";
 import venturestay from "../../Assets/Projects/venturestay.svg";
 import careersphere from "../../Assets/Projects/careersphere.svg";
 
 const projects = [
+  {
+    imgPath: maritimeguard,
+    title: "MaritimeGuard",
+    tagline: "Computer vision and AIS anomaly detection that flags dark vessels.",
+    points: [
+      "Engineered a computer vision pipeline with a fine-tuned YOLOv8s detector (0.70 mAP@50, 100 FPS) and ByteTrack for multi-object vessel tracking.",
+      "Trained an LSTM autoencoder in PyTorch on AIS tracks to flag abnormal vessel behavior from reconstruction error.",
+      "Fused camera and AIS anomaly scores in FastAPI to catch dark vessels, served through a React dashboard deployed on Hugging Face.",
+    ],
+    tech: ["YOLOv8", "PyTorch", "FastAPI", "React"],
+    ghLink: "https://github.com/naman-c25/Maritime-Anomaly-Detection",
+    demoLink: "https://naman2510-maritimeguard.hf.space/dashboard",
+  },
   {
     imgPath: facesync,
     title: "FaceSync",
