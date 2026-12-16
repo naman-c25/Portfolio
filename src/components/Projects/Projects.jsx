@@ -9,6 +9,7 @@ import facesync from "../../Assets/Projects/facesync.svg";
 import meethub from "../../Assets/Projects/meethub.svg";
 import venturestay from "../../Assets/Projects/venturestay.svg";
 import careersphere from "../../Assets/Projects/careersphere.svg";
+import flashdb from "../../Assets/Projects/flashdb.svg";
 
 const projects = [
   {
@@ -75,6 +76,20 @@ const projects = [
     tech: ["Express", "EJS", "MongoDB", "Cloudinary"],
     ghLink: "https://github.com/naman-c25/VentureStay",
     demoLink: "https://wanderlust-project-uukt.onrender.com/",
+  },
+  {
+    imgPath: flashdb,
+    title: "FlashDB",
+    tagline: "A Redis-compatible in-memory data store built from scratch in Java.",
+    points: [
+      "Built a Redis-compatible in-memory data store from scratch in Java with zero runtime dependencies, implementing the real RESP2 wire protocol so redis-cli and Jedis connect unmodified.",
+      "Implemented all 5 core Redis data types with TTL-based lazy/active expiry, maxmemory eviction (LRU/random/volatile-TTL), pub/sub with per-connection outbound queues, and MULTI/EXEC transactions with WATCH-based optimistic locking.",
+      "Added RDB snapshotting and AOF persistence with crash recovery, validated through 200 tests — including concurrent-write races and real Docker SIGKILL restarts proving zero data loss.",
+    ],
+    tech: ["Java", "RESP2", "Docker", "Virtual Threads"],
+    ghLink: "https://github.com/naman-c25/FlashDB",
+    demoLink:
+      "https://raw.githubusercontent.com/naman-c25/FlashDB/main/docs/demo-main.gif",
   },
 ];
 
